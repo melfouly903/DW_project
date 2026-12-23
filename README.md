@@ -90,5 +90,5 @@ Code is split by stage: `src/ingestion`, `cleaning`, `transformation`, `integrat
 | [Elfouly] (Person 2) | API and integration | `src/ingestion/open_meteo.py`, `src/integration/merge_sources.py`, `src/integration/report.py`, `src/validation/validate_integration.py` |
 | [Salma] (Person 3) | Scraping and text | `src/ingestion/wikipedia_scraper.py`, `src/features/text_features.py`, `src/integration/compare_wikipedia.py`, `src/validation/validate_wikipedia.py` |
 | [Mohsen] (Person 4) | Cleaning | `src/cleaning/noaa_cleaning.py`, `src/cleaning/general_cleaning.py`, `reports/cleaning_changelog.csv` |
-| [Ashraf] (Person 5) | Dates, transformation, figures | `src/transformation/` (`date_transform.py`, `climate_aggregation.py`, `transform.py`), `src/visualization/plots.py`, `reports/visualization_notes.md` |
+| [Mohamed Ashraf] (Person 5) | Dates, transformation, figures | `src/transformation/` (`date_transform.py`, `climate_aggregation.py`, `transform.py`), `src/visualization/plots.py`, `reports/visualization_notes.md` |
 | [Rahma] (Person 6) | Validation and publishing | `src/validation/checks.py`, `src/validation/quality_report.py`, `src/pipeline.py`, `src/utils/`, `config.yaml`, `schedule.md`, `README.md`, `data/final/` |
