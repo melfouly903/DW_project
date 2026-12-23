@@ -1,6 +1,6 @@
 # Oral Defense Guide — Egyptian Cities Climate History
 
-## 1. Explain the project in plain English
+## 1. Explain the project in plain English.
 We build a daily climate dataset for six Egyptian cities using three different kinds of public information. NOAA GHCN-Daily gives station measurements; Open-Meteo gives ERA5 gridded historical estimates; Wikipedia provides monthly climate normals and contextual text. The sources are different in spatial scale, time coverage and meaning, so we retain a `source` field and never average the sources together without an explicit analysis.
 
 NOAA's original `.dly` records store temperatures and precipitation in tenths of their units. Person 1 selected defensible stations for five cities and documented that Mansoura has no selected station. Person 2 obtained Open-Meteo daily arrays for a common 1940–2025 period, saved raw JSON responses and metadata, and merged data by city/date. Person 3 politely cached Wikipedia pages and extracted monthly tables, Celsius/Fahrenheit values, footnotes and text features. The pipeline runs offline: it verifies the raw manifest hashes, rebuilds the NOAA tables from the raw `.dly` files and the Open-Meteo table from the cached raw JSON, re-parses the cached Wikipedia HTML, then cleans, integrates, validates and draws the figures.
