@@ -1,0 +1,7 @@
+city,title,file,url,revision_id,retrieved_at_utc,sha256,bytes,climate_tables_found,cells_parsed
+Cairo,Cairo,data/raw/wikipedia/cairo_cairo.html,https://en.wikipedia.org/wiki/Cairo,1391414595,2026-12-15T13:42:41.125007+00:00,0e3177d5c1f404b77c6f37b7a3ab3c17437257c78cbca2d7e2f52e578f577549,1496947,1,182
+Alexandria,Alexandria,data/raw/wikipedia/alexandria_alexandria.html,https://en.wikipedia.org/wiki/Alexandria,1391610761,2026-12-15T13:42:43.230027+00:00,c6d702cee3da2281df7e8a9e78fc771797e5a9ecbd46c2f3c37487bab635fd85,1011020,1,182
+Aswan,Aswan,data/raw/wikipedia/aswan_aswan.html,https://en.wikipedia.org/wiki/Aswan,1391414540,2026-12-15T13:42:45.307169+00:00,81538c96b275fc2df4155aeeaa85eeb779f030da50916827118fec2c2dfbf805,751622,1,169
+Hurghada,Hurghada,data/raw/wikipedia/hurghada_hurghada.html,https://en.wikipedia.org/wiki/Hurghada,1390263866,2026-12-15T13:42:47.381110+00:00,089344541615c36b09495bbd2216981ed0449c1a5bea560e7d868dcd4e42fd9d,385131,2,221
+Luxor,Luxor,data/raw/wikipedia/luxor_luxor.html,https://en.wikipedia.org/wiki/Luxor,1390129704,2026-12-15T13:42:49.449216+00:00,620c66915dda352acbdfa92dcbc152cd1e28c8e9c44cbab669311ad7327b3550,536694,1,156
+Mansoura,"Mansoura,_Egypt",data/raw/wikipedia/mansoura_mansoura__egypt.html,"https://en.wikipedia.org/wiki/Mansoura,_Egypt",1387707096,2026-12-15T13:42:51.518163+00:00,456684c6d9f64e698fc8211bf62cb121c55270a3a7a7647b6938fb51d586a756,257094,1,65

@@ -1,0 +1,21 @@
+project: Egyptian Cities Climate History
+timezone: Africa/Cairo
+cities:
+  Cairo: {latitude: 29.86, longitude: 31.34, noaa_station: EGE00147730}
+  Alexandria: {latitude: 31.184, longitude: 29.949, noaa_station: EGM00062318}
+  Aswan: {latitude: 23.9667, longitude: 32.7831, noaa_station: EG000062414}
+  Hurghada: {latitude: 27.15, longitude: 33.7167, noaa_station: EG000062463}
+  Luxor: {latitude: 26.2, longitude: 32.75, noaa_station: EGM00062403}
+  Mansoura: {latitude: 31.0409, longitude: 31.3785, noaa_station: null}
+date_range: {start: '1940-01-01', end: '2025-12-31'}
+open_meteo: {endpoint: 'https://archive-api.open-meteo.com/v1/archive', model: era5, timeout_seconds: 90, connect_timeout_seconds: 10, retries: 5}
+cleaning: {tmax_min_c: -90, tmax_max_c: 65, tmin_min_c: -90, tmin_max_c: 60}
+missingness: {imputation: none, warning_share: 0.20}
+hot_day_threshold_c: 40
+paths:
+  raw: data/raw
+  interim: data/interim
+  rejected: data/rejected
+  final: data/final
+  reports: reports
+logging: {file: logs/pipeline.log, level: INFO, timezone: UTC}

@@ -1,0 +1,12 @@
+{
+  "city": "Cairo",
+  "title": "Cairo",
+  "url": "https://en.wikipedia.org/wiki/Cairo",
+  "final_url": "https://en.wikipedia.org/wiki/Cairo",
+  "http_status": 200,
+  "retrieved_at_utc": "2026-12-15T13:42:41.125007+00:00",
+  "revision_id": 1391414595,
+  "sha256": "0e3177d5c1f404b77c6f37b7a3ab3c17437257c78cbca2d7e2f52e578f577549",
+  "bytes": 1496947,
+  "user_agent": "EgyptianCitiesClimateHistory/1.0 (student project, contact: salmaahmed246863@gmail.com) python-requests"
+}

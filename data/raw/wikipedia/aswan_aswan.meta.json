@@ -1,0 +1,12 @@
+{
+  "city": "Aswan",
+  "title": "Aswan",
+  "url": "https://en.wikipedia.org/wiki/Aswan",
+  "final_url": "https://en.wikipedia.org/wiki/Aswan",
+  "http_status": 200,
+  "retrieved_at_utc": "2026-12-15T13:42:45.307169+00:00",
+  "revision_id": 1391414540,
+  "sha256": "81538c96b275fc2df4155aeeaa85eeb779f030da50916827118fec2c2dfbf805",
+  "bytes": 751622,
+  "user_agent": "EgyptianCitiesClimateHistory/1.0 (student project, contact: salmaahmed246863@gmail.com) python-requests"
+}

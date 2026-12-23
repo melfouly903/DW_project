@@ -1,0 +1,8 @@
+city,table_index,table_title,period_start,period_end,is_primary_table,column_name,wiki_dew_point,wiki_monthly_extreme_max,wiki_monthly_extreme_min,wiki_prcp_days,wiki_prcp_mm,wiki_record_high_c,wiki_record_low_c,wiki_rel_humidity_pct,wiki_sunshine_hours,wiki_sunshine_pct,wiki_tmax_mean_c,wiki_tmean_c,wiki_tmin_mean_c,wiki_uv_index
+Alexandria,0,"Climate data for Alexandria ( El Nouzha Airport ), 1991–2020 normals, extremes 1957–present",1991,2020,True,Year,13.7,38.2,5.3,31.1,211.6,45.0,0.0,67.9,3298.9,77.0,25.2,20.9,16.8,8.0
+Aswan,0,"Climate data for Aswan (1991–2020, extremes 1918–present)",1991,2020,True,Year,3.4,47.2,4.5,0.4,2.0,51.0,-2.4,26.2,3862.8,88.0,34.2,27.0,20.0,
+Cairo,0,"Climate data for Cairo ( Cairo International Airport ), 1991–2020 normals",1991,2020,True,Year,11.0,44.2,4.3,11.0,24.8,47.8,1.2,56.0,3451.0,77.0,28.1,22.5,17.5,7.8
+Hurghada,0,"Climate data for Hurghada ( Hurghada International Airport ) 1991–2020 normals, extremes 1990–present",1991,2020,True,Year,,,,0.9,7.9,47.0,2.8,,,,30.5,25.3,20.1,
+Hurghada,1,Climate data for Hurghada 1961–1990,1961,1990,False,Year,11.2,,,0.3,5.0,42.6,5.6,46.7,3530.7,,27.9,23.4,18.7,
+Luxor,0,Climate data for Luxor (1991–2020),1991,2020,True,Year,,46.7,2.4,1.9,8.3,50.0,-1.0,39.9,3860.1,87.0,33.6,25.6,17.4,
+Mansoura,0,Climate data for Mansoura,,,True,Year,,,,,54.0,,,74.0,,,28.1,21.2,14.4,

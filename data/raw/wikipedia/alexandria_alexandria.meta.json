@@ -1,0 +1,12 @@
+{
+  "city": "Alexandria",
+  "title": "Alexandria",
+  "url": "https://en.wikipedia.org/wiki/Alexandria",
+  "final_url": "https://en.wikipedia.org/wiki/Alexandria",
+  "http_status": 200,
+  "retrieved_at_utc": "2026-12-15T13:42:43.230027+00:00",
+  "revision_id": 1391610761,
+  "sha256": "c6d702cee3da2281df7e8a9e78fc771797e5a9ecbd46c2f3c37487bab635fd85",
+  "bytes": 1011020,
+  "user_agent": "EgyptianCitiesClimateHistory/1.0 (student project, contact: salmaahmed246863@gmail.com) python-requests"
+}

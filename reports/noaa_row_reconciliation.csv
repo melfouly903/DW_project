@@ -1,0 +1,6 @@
+city,station_id,raw_lines,rejected_lines,lines_other_elements,value_slots,missing_sentinel,rejected_parse,parsed_values,rejected_quality,rejected_duplicate,accepted_values,rejected_tmin_gt_tmax_days,final_daily_rows,slots_reconcile
+Cairo,EGE00147730,1905,0,0,59055,2179,0,56876,20,0,56856,0,19498,True
+Alexandria,EGM00062318,2688,0,723,60915,20006,0,40909,16,0,40893,0,19709,True
+Aswan,EG000062414,2455,0,727,53568,13058,0,40510,0,0,40510,0,18430,True
+Hurghada,EG000062463,1450,0,427,31713,6841,0,24872,5,0,24867,0,12336,True
+Luxor,EGM00062403,611,0,201,12710,2584,0,10126,0,0,10126,0,5607,True

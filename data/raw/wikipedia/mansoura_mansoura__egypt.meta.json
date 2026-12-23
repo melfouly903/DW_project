@@ -1,0 +1,12 @@
+{
+  "city": "Mansoura",
+  "title": "Mansoura,_Egypt",
+  "url": "https://en.wikipedia.org/wiki/Mansoura,_Egypt",
+  "final_url": "https://en.wikipedia.org/wiki/Mansoura,_Egypt",
+  "http_status": 200,
+  "retrieved_at_utc": "2026-12-15T13:42:51.518163+00:00",
+  "revision_id": 1387707096,
+  "sha256": "456684c6d9f64e698fc8211bf62cb121c55270a3a7a7647b6938fb51d586a756",
+  "bytes": 257094,
+  "user_agent": "EgyptianCitiesClimateHistory/1.0 (student project, contact: salmaahmed246863@gmail.com) python-requests"
+}

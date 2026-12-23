@@ -1,0 +1,5 @@
+source,unit,raw,rejected,kept,reconciles
+NOAA,daily values (non-missing),173293,41,173252,True
+NOAA,city-days,75584,4,75580,True
+Open-Meteo,city-days,188472,0,188472,True
+Wikipedia (comparison only),table cells,975,0,975,True

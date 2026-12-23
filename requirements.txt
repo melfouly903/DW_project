@@ -1,0 +1,10 @@
+pandas==2.3.3
+numpy==2.5.5
+requests==2.34.2
+urllib3==2.8.1
+beautifulsoup4==4.15.0
+lxml==6.2.1
+matplotlib==3.11.2
+PyYAML==6.0.5
+tzdata==2026.6
+streamlit==1.52.2

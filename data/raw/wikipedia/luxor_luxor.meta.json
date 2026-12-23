@@ -1,0 +1,12 @@
+{
+  "city": "Luxor",
+  "title": "Luxor",
+  "url": "https://en.wikipedia.org/wiki/Luxor",
+  "final_url": "https://en.wikipedia.org/wiki/Luxor",
+  "http_status": 200,
+  "retrieved_at_utc": "2026-12-15T13:42:49.449216+00:00",
+  "revision_id": 1390129704,
+  "sha256": "620c66915dda352acbdfa92dcbc152cd1e28c8e9c44cbab669311ad7327b3550",
+  "bytes": 536694,
+  "user_agent": "EgyptianCitiesClimateHistory/1.0 (student project, contact: salmaahmed246863@gmail.com) python-requests"
+}

@@ -1,0 +1,12 @@
+{
+  "city": "Hurghada",
+  "title": "Hurghada",
+  "url": "https://en.wikipedia.org/wiki/Hurghada",
+  "final_url": "https://en.wikipedia.org/wiki/Hurghada",
+  "http_status": 200,
+  "retrieved_at_utc": "2026-12-15T13:42:47.381110+00:00",
+  "revision_id": 1390263866,
+  "sha256": "089344541615c36b09495bbd2216981ed0449c1a5bea560e7d868dcd4e42fd9d",
+  "bytes": 385131,
+  "user_agent": "EgyptianCitiesClimateHistory/1.0 (student project, contact: salmaahmed246863@gmail.com) python-requests"
+}

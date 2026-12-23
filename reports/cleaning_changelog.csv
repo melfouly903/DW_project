@@ -1,0 +1,19 @@
+step,column,rule,rows_affected,before_example,after_example
+NOAA parse and unit conversion,TMAX/TMIN/PRCP,Fixed-width .dly slot to one value; tenths divided by 10,173293,Cairo 1904-01-01 TMAX raw 182,18.2
+NOAA missing sentinel,all elements,"-9999 is missing, not a number",44668,-9999,no value
+Open-Meteo reshape,daily arrays,Parallel JSON lists paired into one row per city-day,188472,"time[0], temperature_2m_max[0]",one row
+Wikipedia unit split,value,Separate the metric and imperial number in one cell,676,31.0 (87.8),31.0 and 87.8
+Wikipedia label rule,element,"Mean maximum/minimum are monthly extremes, kept apart from daily means",104,Mean maximum °C (°F),monthly_extreme_max
+NOAA missing audit,tmax_c,Retain missing values; do not impute,9274,Alexandria 1957-01-08: tmax_c empty,still empty (not imputed)
+NOAA missing audit,tmin_c,Retain missing values; do not impute,12075,Alexandria 1957-01-06: tmin_c empty,still empty (not imputed)
+NOAA missing audit,prcp_mm,Retain missing values; do not impute,32139,Alexandria 1957-01-06: prcp_mm empty,still empty (not imputed)
+NOAA physical bounds,tmax_c/tmin_c,"TMAX [-90,65] C; TMIN [-90,60] C; missing retained",0,no rows affected in this run,no rows affected in this run
+NOAA TMIN/TMAX,tmin_c/tmax_c,Reject when both exist and TMIN > TMAX,0,no rows affected in this run,no rows affected in this run
+NOAA duplicate keys,city/date/source,Keep first per source-city-date; sources are not duplicates,0,no rows affected in this run,no rows affected in this run
+Open-Meteo missing audit,tmax_c,Retain missing values; do not impute,0,no missing values,no missing values
+Open-Meteo missing audit,tmin_c,Retain missing values; do not impute,0,no missing values,no missing values
+Open-Meteo missing audit,prcp_mm,Retain missing values; do not impute,6,Alexandria 1940-01-01: prcp_mm empty,still empty (not imputed)
+Open-Meteo physical bounds,tmax_c/tmin_c,"TMAX [-90,65] C; TMIN [-90,60] C; missing retained",0,no rows affected in this run,no rows affected in this run
+Open-Meteo TMIN/TMAX,tmin_c/tmax_c,Reject when both exist and TMIN > TMAX,0,no rows affected in this run,no rows affected in this run
+Open-Meteo duplicate keys,city/date/source,Keep first per source-city-date; sources are not duplicates,0,no rows affected in this run,no rows affected in this run
+NOAA quality-flag policy,quality_flag,Accept blank quality flags; reject any nonblank GHCN quality flag; preserve rejected rows in noaa_rejected_quality_records.csv,41,Cairo 1905-04-24 TMAX=22.9 flag I,moved to noaa_rejected_quality_records.csv

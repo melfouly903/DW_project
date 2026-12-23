@@ -1,0 +1,14 @@
+column_name,data_type,description,unit,source,missing_value_meaning
+city,object,Egyptian city,text,NOAA/Open-Meteo,Not applicable
+date,object,Local daily observation date; Open-Meteo dates use Africa/Cairo timezone,YYYY-MM-DD,NOAA/Open-Meteo,Invalid dates rejected
+date_utc_start,object,"UTC instant at which the local (Africa/Cairo) calendar day starts; exact for Open-Meteo, approximate for NOAA station days",ISO 8601 UTC,derived from date,Not applicable
+source,object,Source identity; observations are not averaged across sources,text,NOAA/Open-Meteo,Not applicable
+tmax_c,float,Daily maximum air temperature,°C,NOAA station / ERA5 grid,"Missing observation, not zero"
+tmin_c,float,Daily minimum air temperature,°C,NOAA station / ERA5 grid,"Missing observation, not zero"
+prcp_mm,float,Daily precipitation sum,mm,NOAA station / ERA5 grid,"Missing observation, not zero"
+station_id,object,NOAA station identifier when applicable,text,NOAA,Not applicable for Open-Meteo
+station_name,object,NOAA station name when applicable,text,NOAA,Not applicable for Open-Meteo
+latitude,float,Requested location latitude for Open-Meteo,decimal degrees,Open-Meteo,Not applicable for NOAA
+longitude,float,Requested location longitude for Open-Meteo,decimal degrees,Open-Meteo,Not applicable for NOAA
+point_type,object,Location selection type,text,Open-Meteo manifest,Not applicable for NOAA
+model,object,Reanalysis model,text,Open-Meteo,Not applicable for NOAA
